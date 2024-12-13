@@ -2,7 +2,7 @@
 
 ## Images
 
-[Picture 1](blob:https://github.com/323c663a-b364-4ff4-bc6f-f32e566de67b)
+[Picture 1](../images/3D_Projection.JPG)
 
 ## Videos 
 
