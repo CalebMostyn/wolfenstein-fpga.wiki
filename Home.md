@@ -71,3 +71,9 @@ Video - 3D Projection Demonstration
 
 *Demonstration of the design programmed to the board. The video shows the swapping from the 2D to 3D view, with the single, hard-coded 3D projection.*
 
+## Citations
+
+- VGA Driver from Dr. Peter Jamieson (vga_driver.v)
+- Attempted Integer Line Intersection Test from Stack Overflow user [@Bojangles](https://stackoverflow.com/questions/21224361/calculate-intersection-of-two-lines-using-integers-only) (line_intersection.v)
+- Line definition Module Written with Assistance from ChatGPT (line.v)
+- Python Script for Raycast Hardcoding with Assistance from ChatGPT (raycast_hardcode.py)
