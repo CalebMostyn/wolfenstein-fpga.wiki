@@ -2,7 +2,7 @@
 
 ## Images
 
-[Picture 1](https://drive.google.com/file/d/19UwFzGtWhiYQMnQbhE20EjJnoHoGzJtj/view?usp=drive_link)
+[Picture 1](https://drive.usercontent.google.com/download?id=19UwFzGtWhiYQMnQbhE20EjJnoHoGzJtj&export=download&authuser=0&confirm=t&uuid=5d08130d-744d-4b47-9d6c-3c46e9adfb35&at=APvzH3qLrSUjgwIrDqpO0jeytUGS:1734129750708)
 
 ## Videos 
 
