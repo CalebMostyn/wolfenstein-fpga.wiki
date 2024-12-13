@@ -4,6 +4,10 @@
 
 ![Hard-Coded 3D Projection](images/3D_Projection.JPG "Hard-Coded 3D Projection")
 
+Figure x - 3D Project
+
+*Image of on-board render of a single 3D frame. Rectangles are drawn corresponding to walls a 2D raycast intersects with, with rectangle height and color relative to distance to and color of the wall hit. Rendered with JavaScript prototype and converted to Verilog with Python script*
+
 ## Videos 
 
 [![Full Demonstration](https://img.youtube.com/vi/j1iOETRh2jQ/0.jpg)](https://www.youtube.com/watch?v=j1iOETRh2jQ)
