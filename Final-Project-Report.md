@@ -2,7 +2,7 @@
 
 ## Images
 
-[Picture 1](https://github.com/CalebMostyn/ece287-final-project/blob/147b41d1697d31ffa1d71e6e6bd3347102143148/images/Initial_Map.JPG)
+[Picture 1](blob:https://github.com/323c663a-b364-4ff4-bc6f-f32e566de67b)
 
 ## Videos 
 
