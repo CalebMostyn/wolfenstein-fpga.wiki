@@ -1,6 +1,10 @@
 // TODO
 
-// Testing video embed
+## Images
+
+[Picture 1](https://drive.google.com/file/d/19UwFzGtWhiYQMnQbhE20EjJnoHoGzJtj/view?usp=drive_link)
+
+## Videos 
 
 [![Full Demonstration](https://img.youtube.com/vi/j1iOETRh2jQ/0.jpg)](https://www.youtube.com/watch?v=j1iOETRh2jQ)
 
