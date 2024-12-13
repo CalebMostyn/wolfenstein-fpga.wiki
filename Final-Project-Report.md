@@ -5,6 +5,7 @@
 [![Full Demonstration](https://img.youtube.com/vi/j1iOETRh2jQ/0.jpg)](https://www.youtube.com/watch?v=j1iOETRh2jQ)
 
 Video 1 - Full Project Demonstration
+
 *Demonstration of the design programmed to the board. The video shows the visuals of the 2D view, the movement, collisions, and 3D projection.*
 
 [![Directional Movement Demonstration](https://img.youtube.com/vi/XajOijlJ-2M/0.jpg)](https://www.youtube.com/watch?v=XajOijlJ-2M)
