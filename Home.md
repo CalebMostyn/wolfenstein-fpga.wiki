@@ -28,6 +28,8 @@ Figure 4 - 3D Projection
 
 ## Videos 
 
+### *The thumbnail images link to the videos.*
+
 [![Full Demonstration](https://img.youtube.com/vi/j1iOETRh2jQ/0.jpg)](https://www.youtube.com/watch?v=j1iOETRh2jQ)
 
 Video 1 - Full Project Demonstration
