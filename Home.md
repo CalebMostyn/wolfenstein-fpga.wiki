@@ -1,5 +1,19 @@
 # Final Project Report
 
+Caleb Mostyn, Noah Webb
+
+## Problem Introduction
+
+For this project our initial goal was to build a simple game similar to Wolfenstein 3D. Wolfenstein 3D utilized a very early, cheap technique for 3D graphics by rendering a 2D scene with simple raycasting. The 3D render of the scene is determined by the 2D rays within the scene, with the color and size of objects being dependent on what the rays hit. This allows for a 3D render without matrix operations, reprojections, rasterization, or other modern graphics techniques like 3D raycasting, as it only requires drawing primitive shapes such as lines, rectangles, or simple sprites. Our lofty end goal was to get a playable game that rendered in 3D using these techniques that included collision detection, enemies, and win/lose screens.
+
+## Development Process
+
+## Description of Design
+
+## Results
+
+## Conclusion
+
 ## Images
 
 ![Initial Grid Map](images/Initial_Map.JPG "Initial Grid Map")
