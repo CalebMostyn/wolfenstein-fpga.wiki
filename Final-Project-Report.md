@@ -2,7 +2,7 @@
 
 ## Images
 
-![Picture 1](images/3D_Projection.JPG)
+![Hard-Coded 3D Projection](images/3D_Projection.JPG "Hard-Coded 3D Projection")
 
 ## Videos 
 
