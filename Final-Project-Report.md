@@ -8,7 +8,7 @@ Figure 1 - Dynamically Drawn Grid Map
 
 *Image of on-board render of the 2D scene. Square modules were used to define the red player square as well as 64 grid squares for the map. A 64 bit number was hard-coded in to correspond to wall or not wall squares of the map. Wall squares were rendered black.*
 
-![Grid Map With Color and Lines](images/Map_Single_Color_And_Lines.heic "Grid Map With Color and Lines")
+![Grid Map With Color and Lines](images/Map_Single_Color_And_Lines.jpg "Grid Map With Color and Lines")
 
 Figure 2 - Colored Grid Map with Gridlines
 
