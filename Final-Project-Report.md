@@ -2,7 +2,29 @@
 
 ## Images
 
-[Picture 1](../tree/main/images/3D_Projection.JPG)
+![Initial Grid Map](images/Initial_Map.JPG "Initial Grid Map")
+
+Figure 1 - Dynamically Drawn Grid Map
+
+*Image of on-board render of the 2D scene. Square modules were used to define the red player square as well as 64 grid squares for the map. A 64 bit number was hard-coded in to correspond to wall or not wall squares of the map. Wall squares were rendered black.*
+
+![Grid Map With Color and Lines](images/Map_Single_Color_And_Lines.heic "Grid Map With Color and Lines")
+
+Figure 2 - Colored Grid Map with Gridlines
+
+*Image of on-board render of the 2D scene. Grid module updated to instantiate horizontal and vertical lines at the grid's square boundaries. Updated background to black and walls to red color.*
+
+![Multi-Color Grid Map](images/Map_With_Colors_And_Lines.JPG "Multi-Color Grid Map")
+
+Figure 3 - Grid Map with Dynamic Coloring
+
+*Image of on-board render of the 2D scene. Grid implementation was updated to include 2 bits for wall or not a wall, with 2'b00 corresponding to empty space, and then 2'd1, 2'd2, and 2'd3 corresponding to red, green, and blue walls.*
+
+![Hard-Coded 3D Projection](images/3D_Projection.JPG "Hard-Coded 3D Projection")
+
+Figure 4 - 3D Projection
+
+*Image of on-board render of a single 3D frame. Rectangles are drawn corresponding to walls a 2D raycast intersects with, with rectangle height and color relative to distance to and color of the wall hit. Rendered with JavaScript prototype and converted to Verilog with Python script.*
 
 ## Videos 
 
